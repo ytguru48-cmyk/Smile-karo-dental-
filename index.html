@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Smile Karo Dental Clinic — Expert dental care by Dr. Richa. Book an appointment today." />
+  <title>Smile Karo Dental Clinic — Dr. Richa</title>
+
+  <!-- Fonts & icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- SEO friendly open graph -->
+  <meta property="og:title" content="Smile Karo Dental Clinic — Dr. Richa">
+  <meta property="og:description" content="Expert dental care by Dr. Richa — preventive, restorative & cosmetic dentistry.">
+  <meta property="og:type" content="website">
+</head>
+<body>
+  <!-- Loading overlay -->
+  <div id="loader" class="loader">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Sticky header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">Smile Karo</a>
+      <nav class="nav">
+        <ul>
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-cta">
+        <a class="btn primary" id="bookHeaderBtn">Book Appointment</a>
+        <a class="btn ghost" href="tel:+919876543210">Call Now</a>
+        <button class="hamburger" aria-label="Open menu" id="hamburger">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Floating dental icons background -->
+  <div class="floating-icons" aria-hidden="true">
+    <span class="icon tooth">🦷</span>
+    <span class="icon brush">🪥</span>
+    <span class="icon xray">📸</span>
+    <span class="icon heart">💙</span>
+  </div>
+
+  <!-- Hero -->
+  <main id="home">
+    <section class="hero container">
+      <div class="hero-content reveal">
+        <h1>Smile with Confidence</h1>
+        <p class="lead">Expert Dental Care by Dr. Richa</p>
+        <div class="hero-cts">
+          <button class="btn primary" id="heroBookBtn">Book Appointment</button>
+          <a class="btn outline" href="tel:+919876543210">Call Now</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="num" data-target="10">0</div>
+            <div class="label">Years Experience</div>
+          </div>
+          <div class="stat">
+            <div class="num" data-target="1500">0</div>
+            <div class="label">Happy Patients</div>
+          </div>
+          <div class="stat">
+            <div class="num" data-target="5000">0</div>
+            <div class="label">Smiles Restored</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-media reveal">
+        <div class="glass-hero">
+          <img src="https://images.unsplash.com/photo-1546484959-f6d4e8a26a5b?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=example" alt="Smiling patient" />
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about container">
+      <div class="about-grid">
+        <div class="about-media reveal">
+          <div class="glass-card">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=example" alt="Dr. Richa — dentist" />
+          </div>
+        </div>
+        <div class="about-content reveal">
+          <h2>Dr. Richa</h2>
+          <p class="lead">Professional female dentist — committed to your smile</p>
+          <ul class="about-list">
+            <li>✔ 10+ years experience</li>
+            <li>✔ Friendly environment</li>
+            <li>✔ Latest dental technology</li>
+            <li>✔ Comfortable treatment</li>
+          </ul>
+          <p><a class="btn primary" id="aboutBookBtn">Book Appointment</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="services container">
+      <div class="section-head reveal">
+        <h3>Our Services</h3>
+        <p class="sub">Comprehensive care for every smile</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Repeat for each service; images are royalty-free placeholders (replace with preferred images) -->
+        <article class="service-card reveal">
+          <img src="https://images.unsplash.com/photo-1588774069503-ef3b7d7d6a12?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=example" alt="Teeth Cleaning">
+          <h4>Teeth Cleaning</h4>
+          <p>Professional cleaning to remove plaque, leaving your teeth bright and healthy.</p>
+          <a class="btn small" href="#contact">Learn More</a>
+        </article>
+
+        <article class="service-card reveal">
+          <img src="https://images.unsplash.com/photo-1615874959471-bb3e2a9db5d7?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=example" alt="Teeth Whitening">
+          <h4>Teeth Whitening</h4>
+          <p>Safe whitening treatments that restore a natural, radiant smile.</p>
+          <a class="btn small" href="#contact">Learn More</a>
+        </article>
+
+        <article class="service-card reveal">
+          <img src="https://images.unsplash.com/photo-1585647341785-70a97b6ed6d9?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=example" alt="Root Canal">
+          <h4>Root Canal Treatment</h4>
+          <p>Pain-relieving root canal treatments performed with precision and care.</p>
+          <a class="btn small" href="#contact">Learn More</a>
+        </article>
+
+        <article class="service-card reveal">
+          <img src="https://images.unsplash.com/photo-1549588033-2e1b8e6f0958?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=example" alt="Dental Implants">
+          <h4>Dental Implants</h4>
+          <p>Durable and natural-looking implants to rebuild your smile.</p>
+          <a class="btn small" href="#contact">Learn More</a>
+        </article>
+
+        <article class="service-card reveal">
+          <img src="https://images.unsplash.com/photo-1560184897-6f2e6b7f32bb?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=example" alt="Braces">
+          <h4>Braces</h4>
+          <p>Orthodontic solutions to straighten teeth and improve bite.</p>
+          <a class="btn small" href="#contact">Learn More</a>
+        </article>
+
+        <article class="service-card reveal">
+          <img src="https://images.unsplash.com/photo-1615874959471-bb3e2a9db5d7?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=example" alt="Invisible Aligners">
+          <h4>Invisible Aligners</h4>
+          <p>Subtle, comfortable aligners to achieve a straighter smile discreetly.</p>
+          <a class="btn small" href="#contact">Learn More</a>
+        </article>
+
+        <article class="service-card reveal">
+          <img src="https://images.unsplash.com/photo-1556228720-40e9f32f85f3?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=example" alt="Smile Makeover">
+          <h4>Smile Makeover</h4>
+          <p>Comprehensive cosmetic dentistry plans tailored to your goals.</p>
+          <a class="btn small" href="#contact">Learn More</a>
+        </article>
+
+        <article class="service-card reveal">
+          <img src="https://images.unsplash.com/photo-1606841150952-31e7b2f2252a?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=example" alt="Tooth Extraction">
+          <h4>Tooth Extraction</h4>
+          <p>Gentle extractions performed with patient comfort in mind.</p>
+          <a class="btn small" href="#contact">Learn More</a>
+        </article>
+
+        <article class="service-card reveal">
+          <img src="https://images.unsplash.com/photo-1606756796649-3d9ae9a7a1f8?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=example" alt="Dental Crowns">
+          <h4>Dental Crowns</h4>
+          <p>Durable crowns that restore teeth function and appearance.</p>
+          <a class="btn small" href="#contact">Learn More</a>
+        </article>
+
+        <article class="service-card reveal">
+          <img src="https://images.unsplash.com/photo-1549576490-b0b4831ef60a?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=example" alt="Kids Dentistry">
+          <h4>Kids Dentistry</h4>
+          <p>Friendly care designed for children's comfort and trust.</p>
+          <a class="btn small" href="#contact">Learn More</a>
+        </article>
+
+        <article class="service-card reveal">
+          <img src="https://images.unsplash.com/photo-1586311603892-c1b4d3b3f6aa?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=example" alt="Gum Treatment">
+          <h4>Gum Treatment</h4>
+          <p>Advanced periodontal care for healthy gums and long-term results.</p>
+          <a class="btn small" href="#contact">Learn More</a>
+        </article>
+
+        <article class="service-card reveal">
+          <img src="https://images.unsplash.com/photo-1591553339340-db9b88ef55aa?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=example" alt="Dental Fillings">
+          <h4>Dental Fillings</h4>
+          <p>Long-lasting, aesthetic fillings to restore tooth structure.</p>
+          <a class="btn small" href="#contact">Learn More</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why container">
+      <div class="section-head reveal">
+        <h3>Why Choose Us</h3>
+        <p class="sub">Care that puts your comfort and results first</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature reveal">
+          <div class="icon">👩‍⚕️</div>
+          <h4>Experienced Dentist</h4>
+        </div>
+        <div class="feature reveal">
+          <div class="icon">💆‍♀️</div>
+          <h4>Painless Treatment</h4>
+        </div>
+        <div class="feature reveal">
+          <div class="icon">🖥️</div>
+          <h4>Digital X-Ray</h4>
+        </div>
+        <div class="feature reveal">
+          <div class="icon">🧴</div>
+          <h4>Sterilized Equipment</h4>
+        </div>
+        <div class="feature reveal">
+          <div class="icon">💰</div>
+          <h4>Affordable Pricing</h4>
+        </div>
+        <div class="feature reveal">
+          <div class="icon">🚑</div>
+          <h4>Emergency Care</h4>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="gallery container">
+      <div class="section-head reveal">
+        <h3>Gallery</h3>
+        <p class="sub">Our clinic & transformations</p>
+      </div>
+
+      <div class="gallery-grid">
+        <img class="gallery-item reveal" src="https://images.unsplash.com/photo-1588774069503-ef3b7d7d6a12?q=80&w=1000&auto=format&fit=crop&ixlib=rb-4.0.3&s=example" alt="Treatment room">
+        <img class="gallery-item reveal" src="https://images.unsplash.com/photo-1600585154340-be6161ea5b41?q=80&w=1000&auto=format&fit=crop&ixlib=rb-4.0.3&s=example" alt="Reception">
+        <img class="gallery-item reveal" src="https://images.unsplash.com/photo-1603398938378-3b2b7d7cc870?q=80&w=1000&auto=format&fit=crop&ixlib=rb-4.0.3&s=example" alt="Dental chair">
+        <img class="gallery-item reveal" src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?q=80&w=1000&auto=format&fit=crop&ixlib=rb-4.0.3&s=example" alt="Equipment">
+        <img class="gallery-item reveal" src="https://images.unsplash.com/photo-1518546305924-21b5a0b9ee97?q=80&w=1000&auto=format&fit=crop&ixlib=rb-4.0.3&s=example" alt="Happy patients">
+        <img class="gallery-item reveal" src="https://images.unsplash.com/photo-1605036924564-43d2a88a7e4b?q=80&w=1000&auto=format&fit=crop&ixlib=rb-4.0.3&s=example" alt="Before & After">
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials container">
+      <div class="section-head reveal">
+        <h3>Testimonials</h3>
+        <p class="sub">What our patients say</p>
+      </div>
+
+      <div class="testi-slider reveal" id="testiSlider">
+        <div class="testi-track">
+          <blockquote class="testi-card">
+            <p>★★★★★</p>
+            <p>"Wonderful experience! Highly recommend Dr. Richa."</p>
+            <cite>— A happy patient</cite>
+          </blockquote>
+          <blockquote class="testi-card">
+            <p>★★★★★</p>
+            <p>"My teeth whitening results are amazing."</p>
+            <cite>— Satisfied patient</cite>
+          </blockquote>
+          <blockquote class="testi-card">
+            <p>★★★★★</p>
+            <p>"Best dental clinic in town."</p>
+            <cite>— Local resident</cite>
+          </blockquote>
+        </div>
+        <div class="testi-controls">
+          <button id="prevTesti" aria-label="Previous testimonial">‹</button>
+          <button id="nextTesti" aria-label="Next testimonial">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Appointment -->
+    <section id="appointment" class="appointment container reveal">
+      <div class="appointment-grid">
+        <div class="appointment-info">
+          <h3>Book Appointment</h3>
+          <p class="sub">Schedule your visit with Dr. Richa</p>
+          <ul class="contact-list">
+            <li>Phone: <a href="tel:+919876543210">+91 9876543210</a></li>
+            <li>Email: <a href="mailto:info@smilekaro.com">info@smilekaro.com</a></li>
+            <li>Timing: Mon–Sat 9 AM – 8 PM</li>
+          </ul>
+        </div>
+
+        <form id="appointmentForm" class="appointment-form">
+          <label>
+            Name
+            <input type="text" name="name" required>
+          </label>
+          <label>
+            Phone Number
+            <input type="tel" name="phone" required>
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required>
+          </label>
+          <label>
+            Preferred Date
+            <input type="date" name="date">
+          </label>
+          <label>
+            Treatment
+            <select name="treatment">
+              <option>Teeth Cleaning</option>
+              <option>Teeth Whitening</option>
+              <option>Root Canal</option>
+              <option>Dental Implants</option>
+            </select>
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="3"></textarea>
+          </label>
+          <button class="btn primary" type="submit">Book Appointment</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="faq container reveal">
+      <div class="section-head">
+        <h3>Frequently Asked Questions</h3>
+      </div>
+
+      <div class="accordion">
+        <div class="acc-item">
+          <button class="acc-btn">Does root canal hurt?</button>
+          <div class="acc-panel">
+            <p>We use modern anesthesia and techniques — most patients experience minimal discomfort.</p>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn">Do you treat children?</button>
+          <div class="acc-panel">
+            <p>Yes — our kids dentistry focuses on comfort and preventive care.</p>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn">Do you accept emergency patients?</button>
+          <div class="acc-panel">
+            <p>Yes — we provide emergency care during clinic hours and try to accommodate urgent cases.</p>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn">How long does teeth whitening take?</button>
+          <div class="acc-panel">
+            <p>Treatment can take from 45 minutes to 2 hours depending on the technique.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact container reveal">
+      <div class="contact-grid">
+        <div>
+          <h3>Smile Karo Dental Clinic</h3>
+          <p>Doctor: Dr. Richa</p>
+          <p>Phone: <a href="tel:+919876543210">+91 9876543210</a></p>
+          <p>Email: <a href="mailto:info@smilekaro.com">info@smilekaro.com</a></p>
+          <p>Clinic timing: Mon–Sat 9 AM – 8 PM</p>
+          <div class="social">
+            <a href="#" aria-label="Instagram">Instagram</a> •
+            <a href="#" aria-label="Facebook">Facebook</a> •
+            <a href="#" aria-label="WhatsApp">WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="map-placeholder">
+          <div class="map-box">Google Map Placeholder</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#appointment">Book Appointment</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>Smile Karo Dental Clinic</p>
+        <p>© 2026 Smile Karo Dental Clinic</p>
+      </div>
+    </div>
+    <button id="scrollTop" class="scroll-top" aria-label="Scroll to top">↑</button>
+  </footer>
+
+  <!-- Appointment success modal -->
+  <div id="modal" class="modal" role="dialog" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <h3>Appointment Booked</h3>
+      <p>Thank you! Your appointment request has been received. We will contact you shortly to confirm.</p>
+      <button class="btn primary" id="modalOk">OK</button>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js" defer></script>
+</body>
+</html>
